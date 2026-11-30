@@ -1,0 +1,33 @@
+# Market entry template for dshmarket (curated DSH plugin list).
+# Fill `maintainer` with the marketplace maintainer's decision before submission.
+schemaVersion: 1
+id: dsh-pre-work
+name: dsh-pre-work
+version: 1.0.0
+authors:
+  - yujh129
+license: MIT
+homepage: https://github.com/yujh129/dsh-pre-work
+repository: https://github.com/yujh129/dsh-pre-work
+install:
+  npm: dsh-pre-work
+  github: github:yujh129/dsh-pre-work
+categories:
+  - workflow
+tags:
+  - pre-step
+  - clarification
+  - prompt-polish
+  - model-selection
+compatibility:
+  dsh: ">=0.2.2-rc.5"
+description:
+  en: >-
+    Pre-step task shaping for DSH agents: classifies each new turn, filters
+    follow-ups for free, clarifies ambiguous requests with clickable questions,
+    and hands the main agent a goal→constraints→completion-criteria brief.
+    Includes /pre-work-model routing for the helper subagents.
+  zh: >-
+    DSH Agent 的任务预处理插件：识别每个新任务，免费放行追问与澄清回答，
+    对模糊请求弹出可点击的澄清问题，并以“目标→约束→完成标准”的任务书交给主
+    Agent；附带 /pre-work-model 为辅助子 Agent 选择模型路由。

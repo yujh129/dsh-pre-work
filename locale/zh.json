@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "dsh-pre-work",
+    "description": "任务预处理：识别每个新任务，对模糊请求弹出可点击的澄清问题，并以“目标→约束→完成标准”的任务书交给主 Agent。"
+  },
+  "config": {
+    "mode": "处理模式",
+    "mode.first-only": "每回合仅处理第一步（推荐）",
+    "mode.every-message": "每一步都尝试处理（仅调试，不推荐）",
+    "polish": "润色子 Agent 模型（全局默认）",
+    "polish.provider": "Provider id —— 留空继承主 Agent",
+    "polish.model": "Model id —— 留空继承主 Agent",
+    "polish.reasoningEffort": "推理力度 —— 留空使用 Provider 默认",
+    "clarify": "澄清子 Agent 模型（全局默认）",
+    "clarify.provider": "Provider id —— 留空继承主 Agent",
+    "clarify.model": "Model id —— 留空继承主 Agent",
+    "clarify.reasoningEffort": "推理力度 —— 留空使用 Provider 默认"
+  },
+  "command": {
+    "pre-work-model": "选择 Pre-work 子 Agent 的模型路由",
+    "pre-work-model.hint": "[子命令]"
+  }
+}

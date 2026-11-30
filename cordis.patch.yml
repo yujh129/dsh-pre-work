@@ -1,0 +1,15 @@
+# dsh-pre-work plugin patch: register the plugin service on the host profile.
+# The bundle loader inserts the package's default export (apply) with this config.
+- insert:
+    - id: dsh-pre-work
+      name: dsh-pre-work
+      config:
+        mode: first-only
+        polish:
+          provider: ''
+          model: ''
+          reasoningEffort: ''
+        clarify:
+          provider: ''
+          model: ''
+          reasoningEffort: ''

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "dsh-pre-work",
+    "description": "Pre-step task shaping: classify each new task, clarify ambiguous requests with clickable questions, and hand the main agent a goal→constraints→completion-criteria brief."
+  },
+  "config": {
+    "mode": "Processing mode",
+    "mode.first-only": "Shape only the first step of each user turn (recommended)",
+    "mode.every-message": "Attempt shaping on every step (debug only, not recommended)",
+    "polish": "Polish subagent model (global default)",
+    "polish.provider": "Provider id — empty inherits the main agent",
+    "polish.model": "Model id — empty inherits the main agent",
+    "polish.reasoningEffort": "Reasoning effort — empty uses the provider default",
+    "clarify": "Clarify subagent model (global default)",
+    "clarify.provider": "Provider id — empty inherits the main agent",
+    "clarify.model": "Model id — empty inherits the main agent",
+    "clarify.reasoningEffort": "Reasoning effort — empty uses the provider default"
+  },
+  "command": {
+    "pre-work-model": "Choose model routes for the pre-work helper subagents",
+    "pre-work-model.hint": "[subcommand]"
+  }
+}
