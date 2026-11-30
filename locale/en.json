@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "dsh-pre-work",
-    "description": "Pre-step task shaping: classify each new task, clarify ambiguous requests with clickable questions, and hand the main agent a goal→constraints→completion-criteria brief."
+    "description": "A DSH plugin that selectively and automatically polishes requests before DSH starts working."
   },
   "config": {
     "mode": "Processing mode",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "dsh-pre-work",
-    "description": "任务预处理：识别每个新任务，对模糊请求弹出可点击的澄清问题，并以“目标→约束→完成标准”的任务书交给主 Agent。"
+    "description": "一个 DSH 插件——在 DSH 开工前选择性地自动进行润色。"
   },
   "config": {
     "mode": "处理模式",

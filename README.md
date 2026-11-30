@@ -2,7 +2,7 @@
 
 [中文文档](./README.zh-CN.md)
 
-**One-line:** A DeepSeek Harness (DSH) plugin that intercepts the first step of each user turn, filters out follow-ups, and turns fuzzy "do a thing" requests into either a clarifying question round or a polished **goal → constraints → completion criteria** brief before the main agent ever sees them — with `/pre-work-model` to route the two helper subagents to any authorized model.
+**One-line:** A DSH plugin that selectively and automatically polishes requests before DSH starts working.
 
 ---
 

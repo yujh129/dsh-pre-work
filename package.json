@@ -1,7 +1,7 @@
 {
   "name": "dsh-pre-work",
   "version": "1.0.0",
-  "description": "Pre-step task shaping for DSH agents: classify each new task, clarify ambiguous requests with clickable questions, and deliver a goal→constraints→completion-criteria brief to the main agent; plus /pre-work-model routing for the helper subagents.",
+  "description": "A DSH plugin that selectively and automatically polishes requests before DSH starts working.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
